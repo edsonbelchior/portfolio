@@ -2,7 +2,7 @@
 
 # Edson Belchior
 
-**Desenvolvimento web e marketing digital**
+**Analista de Sistemas**
 
 Natal/RN, Brasil
 
