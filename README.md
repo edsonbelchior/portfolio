@@ -12,7 +12,7 @@ Natal/RN, Brasil
 
 ## Sobre mim
 
-Sou desenvolvedor web e profissional de marketing freelancer em Natal/RN e também atuo na área de TI. Hoje estou estudando Python, Django ORM e SQL e me aprofundando em defesa cibernética e em inteligência artificial (IA). No dia a dia, crio sites institucionais, catálogos integrados a sistemas de gestão, aplicações web e campanhas de e-mail marketing.
+Sou desenvolvedor web. Hoje estou estudando Python, Django ORM e SQL e me aprofundando em defesa cibernética e em inteligência artificial (IA). No dia a dia, crio sites institucionais, catálogos integrados a sistemas de gestão, aplicações web e crio campanhas de e-mail marketing.
 
 Nos meus projetos, combino desenvolvimento com uma visão de marketing: a interface precisa apresentar bem o negócio, facilitar o contato com a empresa e ser encontrada nos buscadores. Também dedico atenção à segurança, ao desempenho e à experiência no celular.
 
